@@ -94,6 +94,9 @@ func (s *Store) accept(e Event) (bool, error) {
 		s.duplicate++
 		return false, nil
 	}
+	if os.Getenv("RENDER_DEMO") == "1" && len(s.accepted) >= 5000 {
+		return false, errors.New("demo event quota reached; try after the service resets")
+	}
 	if len(s.pending) >= 10000 {
 		return false, errors.New("queue full")
 	}

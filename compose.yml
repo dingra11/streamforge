@@ -1,6 +1,7 @@
 services:
   streamforge:
     build: .
+    command: [streamforge]
     ports: ['127.0.0.1:8300:8300']
     volumes: ['events:/data']
 volumes:
