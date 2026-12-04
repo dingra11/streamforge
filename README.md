@@ -1,6 +1,6 @@
 # StreamForge — Event observability console
 
-**Local-development engineering project** · v2 · [Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md)
+[Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md)
 
 Go HTTP producer, asynchronous journal consumer, one-minute aggregations and live WebSocket updates.
 
