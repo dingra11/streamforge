@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+build/
+data/
+*.db
+.DS_Store
+streamforge
